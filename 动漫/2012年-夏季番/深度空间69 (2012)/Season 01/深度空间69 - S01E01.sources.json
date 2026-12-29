@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "work_id": "660c8cad97bb",
+  "title": "深度空间69",
+  "year": "2012",
+  "tmdb": "",
+  "path": "动漫/2012年-夏季番/深度空间69 (2012)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【深度空间69深空69】Deep Space 69 - S01E01 - 领航员Pilot【1080P】【英文字幕】",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1z441117xf",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "黑茶菌",
+        "play": 1369,
+        "duration_ms": 178000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1z441117xf",
+        "title": "【深度空间69深空69】Deep Space 69 - S01E01 - 领航员Pilot【1080P】【英文字幕】",
+        "long_title": "",
+        "duration_ms": 178000,
+        "author": "黑茶菌",
+        "play": 1369
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

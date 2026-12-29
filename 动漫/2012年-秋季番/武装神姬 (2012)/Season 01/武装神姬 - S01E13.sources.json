@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "a662f8e2c48a",
+  "title": "武装神姬",
+  "year": "2012",
+  "tmdb": "",
+  "path": "动漫/2012年-秋季番/武装神姬 (2012)",
+  "season": 1,
+  "episode": 13,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "武装神姬 第13话 Install ｘ Dream",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2013-07-11",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep13337",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1480000
+      },
+      "episode": 13,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 13,
+        "ep_id": 13337,
+        "cid": 66027323,
+        "bvid": "BV1rr4y1k7tS",
+        "season_id": 741,
+        "title": "13",
+        "long_title": "Install ｘ Dream",
+        "duration_ms": 1480000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

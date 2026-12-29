@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "9095852e7480",
+  "title": "怪诞小镇 第一季",
+  "year": "2012",
+  "tmdb": "",
+  "path": "动漫/2012年-春季番/怪诞小镇 第一季 (2012)",
+  "season": 1,
+  "episode": 13,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "Gravity Falls Season 1  S01E13",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV11Bt9e9EGd",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "猫猫的日常很快乐",
+        "play": 50,
+        "duration_ms": 1071000
+      },
+      "episode": 13,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 13,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV11Bt9e9EGd",
+        "title": "Gravity Falls Season 1  S01E13",
+        "long_title": "",
+        "duration_ms": 1071000,
+        "author": "猫猫的日常很快乐",
+        "play": 50
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

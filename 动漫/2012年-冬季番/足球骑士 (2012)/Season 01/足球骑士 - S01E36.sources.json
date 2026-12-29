@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "315f63291066",
+  "title": "足球骑士",
+  "year": "2012",
+  "tmdb": "",
+  "path": "动漫/2012年-冬季番/足球骑士 (2012)",
+  "season": 1,
+  "episode": 36,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "足球骑士 第36话 暴风警告发布",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2020-12-01",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep14873",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1517000
+      },
+      "episode": 36,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 36,
+        "ep_id": 14873,
+        "cid": 252564793,
+        "bvid": "BV1mr4y1w7nj",
+        "season_id": 827,
+        "title": "36",
+        "long_title": "暴风警告发布",
+        "duration_ms": 1517000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "d95d13a63d34",
+  "title": "宇宙兄弟",
+  "year": "2012",
+  "tmdb": "",
+  "path": "动漫/2012年-春季番/宇宙兄弟 (2012)",
+  "season": 1,
+  "episode": 87,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "宇宙兄弟 第87话 回到自己的所在之处",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2015-04-01",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep30105",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1430020
+      },
+      "episode": 87,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 87,
+        "ep_id": 30105,
+        "cid": 3346204,
+        "bvid": "BV1134y1d7rX",
+        "season_id": 1657,
+        "title": "87",
+        "long_title": "回到自己的所在之处",
+        "duration_ms": 1430020
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

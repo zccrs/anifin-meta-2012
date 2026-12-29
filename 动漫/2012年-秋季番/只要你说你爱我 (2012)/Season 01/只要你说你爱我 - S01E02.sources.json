@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "ca46c27ee567",
+  "title": "只要你说你爱我",
+  "year": "2012",
+  "tmdb": "",
+  "path": "动漫/2012年-秋季番/只要你说你爱我 (2012)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "只要你说你爱我 第2话 炸鸡味的",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2012-10-14",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep13263",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1422000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 13263,
+        "cid": 52782705,
+        "bvid": "BV1pS4y1d7T6",
+        "season_id": 735,
+        "title": "2",
+        "long_title": "炸鸡味的",
+        "duration_ms": 1422000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

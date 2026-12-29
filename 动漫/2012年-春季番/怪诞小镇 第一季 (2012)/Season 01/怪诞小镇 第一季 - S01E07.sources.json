@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "9095852e7480",
+  "title": "怪诞小镇 第一季",
+  "year": "2012",
+  "tmdb": "",
+  "path": "动漫/2012年-春季番/怪诞小镇 第一季 (2012)",
+  "season": 1,
+  "episode": 7,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【保姆级美剧动画片学英语】怪诞小镇第一季 | 附有单词、地道表达注释 EP07.01",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1Sc411H75F",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "HappyLetterPHX",
+        "play": 4744,
+        "duration_ms": 728000
+      },
+      "episode": 7,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 7,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1Sc411H75F",
+        "title": "【保姆级美剧动画片学英语】怪诞小镇第一季 | 附有单词、地道表达注释 EP07.01",
+        "long_title": "",
+        "duration_ms": 728000,
+        "author": "HappyLetterPHX",
+        "play": 4744
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

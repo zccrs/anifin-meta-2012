@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "7d3cda92f59b",
+  "title": "新网球王子",
+  "year": "2012",
+  "tmdb": "",
+  "path": "动漫/2012年-冬季番/新网球王子 (2012)",
+  "season": 1,
+  "episode": 12,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "新网球王子 第12话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2018-11-14",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep255271",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1420201
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 255271,
+        "cid": 62856471,
+        "bvid": "BV1NR4y1b7Dz",
+        "season_id": 4625,
+        "title": "12",
+        "long_title": "",
+        "duration_ms": 1420201
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

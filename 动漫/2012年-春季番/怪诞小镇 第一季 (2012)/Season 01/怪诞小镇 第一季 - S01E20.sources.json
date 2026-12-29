@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "9095852e7480",
+  "title": "怪诞小镇 第一季",
+  "year": "2012",
+  "tmdb": "",
+  "path": "动漫/2012年-春季番/怪诞小镇 第一季 (2012)",
+  "season": 1,
+  "episode": 20,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【怪诞小镇】S1E20 第一季双语字幕学习素材 Gravity Falls 迪幻字幕组",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV19o19YYEde",
+      "score": 20,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "爱学习的yoyo菌",
+        "play": 4890,
+        "duration_ms": 1450000
+      },
+      "episode": 20,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 20,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV19o19YYEde",
+        "title": "【怪诞小镇】S1E20 第一季双语字幕学习素材 Gravity Falls 迪幻字幕组",
+        "long_title": "",
+        "duration_ms": 1450000,
+        "author": "爱学习的yoyo菌",
+        "play": 4890
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

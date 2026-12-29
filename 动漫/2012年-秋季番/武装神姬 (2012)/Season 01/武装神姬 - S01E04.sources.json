@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "a662f8e2c48a",
+  "title": "武装神姬",
+  "year": "2012",
+  "tmdb": "",
+  "path": "动漫/2012年-秋季番/武装神姬 (2012)",
+  "season": 1,
+  "episode": 4,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "武装神姬 第4话 是赛车唷！绕公园一圈",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2012-10-26",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep13346",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1471000
+      },
+      "episode": 4,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 4,
+        "ep_id": 13346,
+        "cid": 66026659,
+        "bvid": "BV1tU4y1u7w3",
+        "season_id": 741,
+        "title": "4",
+        "long_title": "是赛车唷！绕公园一圈",
+        "duration_ms": 1471000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}
