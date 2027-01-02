@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "work_id": "915aed7ca0d9",
+  "title": "黑魔女学园",
+  "year": "2012",
+  "tmdb": "",
+  "path": "动漫/2012年-春季番/黑魔女学园 (2012)",
+  "season": 1,
+  "episode": 35,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Kuromajo-san ga Tooru!! 黒魔女さんが通る!! 第35話 「黒魔女さんと落語」 (NHK-E 1280x720 x264 AAC)",
+      "magnet": "magnet:?xt=urn:btih:69079fcf453d23fefa61c337046e38e85d18b2e4&dn=Kuromajo-san%20ga%20Tooru%21%21%20%E9%BB%92%E9%AD%94%E5%A5%B3%E3%81%95%E3%82%93%E3%81%8C%E9%80%9A%E3%82%8B%21%21%20%E7%AC%AC35%E8%A9%B1%20%E3%80%8C%E9%BB%92%E9%AD%94%E5%A5%B3%E3%81%95%E3%82%93%E3%81%A8%E8%90%BD%E8%AA%9E%E3%80%8D%20%28NHK-E%201280x720%20x264%20AAC%29",
+      "infohash": "69079fcf453d23fefa61c337046e38e85d18b2e4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 21 Apr 2013 15:08:00 -0000",
+      "page_url": "https://nyaa.si/download/426053.torrent",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC"
+      },
+      "episode": 35
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

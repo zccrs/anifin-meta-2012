@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "work_id": "5adb6035bc4b",
+  "title": "圣斗士星矢Ω",
+  "year": "2012",
+  "tmdb": "",
+  "path": "动漫/2012年-春季番/圣斗士星矢Ω (2012)",
+  "season": 1,
+  "episode": 3,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【SweetDreamDay】[聖鬥士星矢Ω Saint Seiya Omega] 第03話 [HDTVrip 1080p 24bit音质 粤日雙语 英文字幕]",
+      "magnet": "magnet:?xt=urn:btih:ZLD7S7WFHX5KKHSGD2G6U53X5YONUNRS&dn=_________Saint+Seiya+Omega_+03+%5B1080P+x264+FLAC+2.0++DualAudio%5D-SweetDreamDay.mkv&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fheyloli.me%3A6970%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 21 Jun 2013 17:45:33 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/306856_SweetDreamDay_Saint_Seiya_Omega_03_HDTVrip_1080p_24bit.html",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SweetDreamDay"
+      },
+      "episode": 3
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

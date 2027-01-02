@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "work_id": "915aed7ca0d9",
+  "title": "黑魔女学园",
+  "year": "2012",
+  "tmdb": "",
+  "path": "动漫/2012年-春季番/黑魔女学园 (2012)",
+  "season": 1,
+  "episode": 34,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Kuromajo-san ga Tooru!! 黒魔女さんが通る!! 第34話 「黒魔女さんの文房具店」 (NHK-E 1280x720 x264 AAC)",
+      "magnet": "magnet:?xt=urn:btih:756c4ea6dfc2c968b57bf155981916ac2c1271ca&dn=Kuromajo-san%20ga%20Tooru%21%21%20%E9%BB%92%E9%AD%94%E5%A5%B3%E3%81%95%E3%82%93%E3%81%8C%E9%80%9A%E3%82%8B%21%21%20%E7%AC%AC34%E8%A9%B1%20%E3%80%8C%E9%BB%92%E9%AD%94%E5%A5%B3%E3%81%95%E3%82%93%E3%81%AE%E6%96%87%E6%88%BF%E5%85%B7%E5%BA%97%E3%80%8D%20%28NHK-E%201280x720%20x264%20AAC%29",
+      "infohash": "756c4ea6dfc2c968b57bf155981916ac2c1271ca",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 21 Apr 2013 15:07:00 -0000",
+      "page_url": "https://nyaa.si/download/426052.torrent",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC"
+      },
+      "episode": 34
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}
